@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Pro Ad Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="header">
+      <img src="icons/icon48.png" alt="Ad Blocker" class="logo">
+      <h2>Pro Ad Blocker</h2>
+    </div>
+    
+    <div class="status-section">
+      <div class="status-indicator" id="statusIndicator">
+        <span class="dot active"></span>
+        <span id="statusText">Active</span>
+      </div>
+      <span class="blocked-count" id="blockedCount">0 blocked</span>
+    </div>
+    
+    <div class="controls">
+      <div class="control-item">
+        <span class="control-label">🌐 Pause All</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="pauseAll">
+          <span class="slider"></span>
+        </label>
+      </div>
+      
+      <div class="control-item">
+        <span class="control-label">📄 Pause on Page</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="pausePage">
+          <span class="slider"></span>
+        </label>
+      </div>
+      
+      <div class="control-item">
+        <span class="control-label">⏸️ Turn Off</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="turnOff">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+    
+    <div class="info-section">
+      <div id="currentSite">Current Site: <span id="siteName">Loading...</span></div>
+      <div id="siteStatus" class="site-status">Status: <span id="siteStatusText">Active</span></div>
+    </div>
+    
+    <div class="whitelist-section">
+      <h4>⚪ Whitelist</h4>
+      <div class="whitelist-input">
+        <input type="text" id="whitelistInput" placeholder="Add site to whitelist...">
+        <button id="addWhitelist">Add</button>
+      </div>
+      <div id="whitelistList"></div>
+    </div>
+    
+    <div class="footer">
+      <button id="refreshPage" class="footer-btn">🔄 Refresh Page</button>
+      <button id="resetStats" class="footer-btn">📊 Reset Stats</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
